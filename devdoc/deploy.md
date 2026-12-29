@@ -1,8 +1,7 @@
 Deploying
 =========
 
-1. Download the latest version of libfbclient.so / fbclient.dll for the various
-platforms, and replace the files under `src/main/resources`
+1. Download the latest versions of the Firebird archives and run `./get-libraries.sh <version>`
 
 2. Update the artifact version with
 

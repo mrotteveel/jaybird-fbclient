@@ -11,7 +11,7 @@ platforms:
 
 * Windows (x86, and x86-64)
 * Linux (x86, x86-64, and, since 5.0.1.0, aarch64, and arm)
-* macOS (since 5.0.1.0: x86-64, and aarch64)
+* macOS (since 5.0.1.0: aarch64, 5.0.1.0 - 5.0.4.0: x86-64)
 
 It can be used with [Jaybird](https://github.com/FirebirdSQL/jaybird) for 
 the `native` protocol. It does not support the `embedded` protocol.
@@ -71,7 +71,7 @@ The available classifiers are:
 
 * `darwin` (macOS)
   * `darwin-aarch64`
-  * `darwin-x86`
+  * `darwin-x86` (not available for 5.0.5 and higher)
 * `linux` (Linux)
   * `linux-aarch64`
   * `linux-arm`
