@@ -48,7 +48,7 @@ for jnaArch in "${!windowsVariants[@]}"; do
       echo "Could not extract fbclient for $archiveFile" >&2
     fi
   else
-    echo "Could not find $archiveFile (maybe not download or version is incorrect)" >&2
+    echo "Could not find $archiveFile (maybe not downloaded or version is incorrect)" >&2
   fi
 done
 
@@ -69,7 +69,7 @@ if [ -f "$archiveFile" ]; then
     rm -rf "./$stagingTmpDir"
   fi
 else
-  echo "Could not find $archiveFile (maybe not download or version is incorrect)" >&2
+  echo "Could not find $archiveFile (maybe not downloaded or version is incorrect)" >&2
 fi
 
 # Extracting Linux
@@ -89,7 +89,7 @@ for jnaArch in "${!linuxVariants[@]}"; do
       echo "Could not extract fbclient for $archiveFile" >&2
     fi
   else
-    echo "Could not find $archiveFile (maybe not download or version is incorrect)"
+    echo "Could not find $archiveFile (maybe not downloaded or version is incorrect)"
   fi
 done
 
