@@ -26,6 +26,12 @@ else
   exit 1
 fi
 
+# Clean out staging root
+if [ -e "$stagingRoot" ]; then
+  echo "Deleting files from $stagingRoot"
+  rm -rf "./$stagingRoot"
+fi
+
 # Extracting Windows
 
 # key: JNA architecture; value: Firebird architecture
@@ -60,7 +66,7 @@ if [ -f "$archiveFile" ]; then
   if [ ! -f "$stagingDir/libfbclient.dylib" ]; then
     echo "Could not extract fbclient for $archiveFile" >&2
   else
-    rm -rf "$stagingTmpDir"
+    rm -rf "./$stagingTmpDir"
   fi
 else
   echo "Could not find $archiveFile (maybe not download or version is incorrect)" >&2
@@ -91,7 +97,7 @@ done
 #
 # Might not be empty if errors occurred during extraction for macOS (darwin).
 
-rmdir --ignore-fail-on-non-empty "$tmpRoot"
+rmdir --ignore-fail-on-non-empty "./$tmpRoot"
 
 expectedLibs=( "darwin-aarch64/libfbclient.dylib" "linux-aarch64/libfbclient.so" "linux-arm/libfbclient.so"
   "linux-x86/libfbclient.so" "linux-x86-64/libfbclient.so" "win32-x86/fbclient.dll" "win32-x86-64/fbclient.dll" )

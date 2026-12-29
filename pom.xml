@@ -11,6 +11,10 @@
     <name>Firebird Native Client Distribution for Jaybird</name>
     <description>Firebird native client libraries packaged for use with Jaybird 3 and higher</description>
     <url>https://www.firebirdsql.org/</url>
+
+    <properties>
+        <firebird.version>5.0.5.2084-0</firebird.version>
+    </properties>
     
     <inceptionYear>2019</inceptionYear>
     <developers>
@@ -50,6 +54,26 @@
             </resource>
         </resources>
         <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.8.0</version>
+                <executions>
+                    <execution>
+                        <id>Extract fbclient libraries</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <executable>${project.basedir}/get-libraries.sh</executable>
+                    <arguments>
+                        <argument>${firebird.version}</argument>
+                    </arguments>
+                </configuration>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>

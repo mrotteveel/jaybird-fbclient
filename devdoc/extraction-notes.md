@@ -1,10 +1,9 @@
 # Notes for extracting files
 
 1. Download the archives from the Firebird site to `~/Downloads`
-2. Run `get-libraries.sh <version>` where `<version>` is the full Firebird version (e.g. `5.0.4.1812-0`)
-3. Copy files from `staging` to `src/main/resources`
-4. Update the version (e.g. `mvn versions:set -DnewVersion=5.0.4.0`)`
-5. See 
+2. Update property `firebird.version` to the full Firebird version (e.g. `5.0.4.1812-0`)
+3. Update the version (e.g. `mvn versions:set -DnewVersion=5.0.4.0-SNAPSHOT`)`
+4. See also `deploy.md` 
 
 TODO: Consider automating steps 3 and 4 as well, and maybe step 1.
 TODO: Step 3 might be eliminated by not committing the binaries to git, and instead taking them from staging directly
