@@ -5,8 +5,7 @@
 3. Update the version (e.g. `mvn versions:set -DnewVersion=5.0.4.0-SNAPSHOT`)`
 4. See also `deploy.md` 
 
-TODO: Consider automating steps 3 and 4 as well, and maybe step 1.
-TODO: Step 3 might be eliminated by not committing the binaries to git, and instead taking them from staging directly
+TODO: Consider automating step 1.
 
 NOTE: The following notes are retained for historic reasons and reference purposes.
 
