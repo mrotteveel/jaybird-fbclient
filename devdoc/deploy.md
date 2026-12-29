@@ -36,7 +36,7 @@ of the `org.firebirdsql.jdbc:fbclient` version for that Firebird version.
 5. Push tag using
 
     ```
-    git push origin v3.0.4.0
+    git push origin v5.0.4.0
     ```
 
 6. To deploy to Maven use
