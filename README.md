@@ -30,7 +30,7 @@ For example, for Jaybird 6.0.7:
     <dependency>
         <groupId>org.firebirdsql.jdbc</groupId>
         <artifactId>fbclient</artifactId>
-        <version>5.0.4.0</version>
+        <version>5.0.5.0</version>
     </dependency>
     <dependency>
         <groupId>org.firebirdsql.jdbc</groupId>
@@ -71,7 +71,7 @@ The available classifiers are:
 
 * `darwin` (macOS)
   * `darwin-aarch64`
-  * `darwin-x86` (not available for 5.0.5 and higher)
+  * `darwin-x86` (not available for 5.0.5.0 and higher)
 * `linux` (Linux)
   * `linux-aarch64`
   * `linux-arm`
@@ -90,7 +90,7 @@ For example, to only get the Windows 64-bit (x86-64/AMD64) library:
 <dependency>
     <groupId>org.firebirdsql.jdbc</groupId>
     <artifactId>fbclient</artifactId>
-    <version>5.0.4.0</version>
+    <version>5.0.5.0</version>
     <classifier>win32-x86-64</classifier>
 </dependency>
 ```
@@ -98,9 +98,9 @@ For example, to only get the Windows 64-bit (x86-64/AMD64) library:
 Download
 --------
 
-### Version 5.0.4.0 ###
+### Version 5.0.5.0 ###
 
-[fbclient-5.0.4.0.jar](https://repo1.maven.org/maven2/org/firebirdsql/jdbc/fbclient/5.0.4.0/)
+[fbclient-5.0.5.0.jar](https://repo1.maven.org/maven2/org/firebirdsql/jdbc/fbclient/5.0.5.0/)
 
 ### Version 4.0.5.0 ###
 
